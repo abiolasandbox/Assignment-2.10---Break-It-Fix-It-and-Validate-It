@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Green Garden Club</title>
+</head>
+<body>
+  <header>
+    <p>Green Garden Club</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#join">Join</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Welcome to the Green Garden Club</h1>
+    <section id="about">
+      <h2>What we do</h2>
+      <p>We grow vegetables together.</p>
+      <p>Join us every Saturday.</p>
+      <img
+        src="images/garden.jpg"
+        alt="Club members planting rows of lettuce in the garden"
+      >
+      <ul>
+        <li>Planting</li>
+        <li>Watering</li>
+      </ul>
+      <p><strong>Tip: <em>water early</em></strong></p>
+    </section>
+    <section id="join">
+      <h2>Join the club</h2>
+      <form action="/join" method="post">
+        <p>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name">
+        </p>
+        <p>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email">
+        </p>
+        <p>
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone">
+        </p>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Green Garden Club</p>
+  </footer>
+</body>
+</html>
